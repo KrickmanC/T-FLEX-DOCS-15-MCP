@@ -1,0 +1,17 @@
+services:
+  t-flex-docs-15-mcp:
+    build: .
+    image: t-flex-docs-15-mcp:latest
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      TFLEX_API_BASE_URL: ${TFLEX_API_BASE_URL:-https://raw.githubusercontent.com/KrickmanC/T-FLEX-DOCs-15-API/main/}
+      TFLEX_FETCH_TIMEOUT_MS: ${TFLEX_FETCH_TIMEOUT_MS:-45000}
+      TFLEX_CACHE_TTL_MS: ${TFLEX_CACHE_TTL_MS:-300000}
+      TFLEX_MAX_DATASET_BYTES: ${TFLEX_MAX_DATASET_BYTES:-100663296}
+      TFLEX_MAX_DOCUMENT_BYTES: ${TFLEX_MAX_DOCUMENT_BYTES:-33554432}
+      MCP_MAX_TOOL_OUTPUT_CHARS: ${MCP_MAX_TOOL_OUTPUT_CHARS:-120000}
+      MCP_HOST: 0.0.0.0
+      MCP_PORT: 3000
+      MCP_ALLOWED_ORIGINS: ${MCP_ALLOWED_ORIGINS:-*}

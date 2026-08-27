@@ -1,0 +1,12 @@
+{
+  "project": "fixture-t-flex-docs-15-api",
+  "product": "T-FLEX DOCs 15 fixture",
+  "source_version": "15.4.0.28",
+  "symbol_count": 3,
+  "type_page_count": 1,
+  "page_count": 4,
+  "datasets": {
+    "symbols": "llm/symbols.jsonl",
+    "page_index": "llm/page_index.jsonl"
+  }
+}

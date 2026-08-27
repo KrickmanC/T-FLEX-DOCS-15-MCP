@@ -1,0 +1,9 @@
+.git
+.github
+node_modules
+npm-debug.log*
+.env
+coverage
+test
+site
+PUBLISH.md

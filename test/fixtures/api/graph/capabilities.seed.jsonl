@@ -1,0 +1,1 @@
+{"id":"connection","title":"Подключение и сеанс","description":"Создание подключения к серверу DOCs и управление сеансом","keywords":["ServerConnection","Connect","подключение"],"symbol_ids":["T:Example.ServerConnection","M:Example.ServerConnection.Connect(System.String)"]}

@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: t-flex-docs-15-mcp
+    runtime: docker
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /healthz
+    envVars:
+      - key: MCP_HOST
+        value: 0.0.0.0
+      - key: MCP_ALLOWED_ORIGINS
+        value: "*"
+      - key: TFLEX_API_BASE_URL
+        value: https://raw.githubusercontent.com/KrickmanC/T-FLEX-DOCs-15-API/main/

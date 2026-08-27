@@ -1,0 +1,7 @@
+{
+  "datasets": {
+    "api": [{"path":"llm/pages/api-000.jsonl","records":3,"bytes":1,"sha256":"fixture"}],
+    "manual": [{"path":"llm/pages/manual-000.jsonl","records":1,"bytes":1,"sha256":"fixture"}]
+  },
+  "total_records": 4
+}

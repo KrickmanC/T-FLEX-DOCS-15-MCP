@@ -1,0 +1,9 @@
+{
+  "project": "fixture-graph",
+  "node_count": 4,
+  "edge_count": 2,
+  "capability_count": 1,
+  "files": {
+    "capabilities": "graph/capabilities.seed.jsonl"
+  }
+}

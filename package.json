@@ -1,0 +1,23 @@
+{
+  "name": "t-flex-docs-15-mcp",
+  "version": "1.0.0",
+  "description": "Read-only MCP server for the T-FLEX DOCs 15 documentation and .NET API knowledge layer.",
+  "type": "module",
+  "private": true,
+  "license": "GPL-3.0-only",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "start": "node src/http.js",
+    "start:stdio": "node src/stdio.js",
+    "test": "node --test --test-reporter=spec",
+    "smoke:live": "node scripts/smoke-live.js",
+    "check": "node --check src/tflex-api.js && node --check src/server.js && node --check src/stdio.js && node --check src/http.js && node --check test/client.test.js && node --check test/http.test.js && node --check scripts/smoke-live.js && node --check site/app.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.26.0",
+    "express": "5.1.0",
+    "zod": "3.25.76"
+  }
+}

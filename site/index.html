@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="T-FLEX DOCs 15 MCP — read-only Model Context Protocol server and documentation dataset dashboard.">
+  <title>T-FLEX DOCs 15 MCP</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">MODEL CONTEXT PROTOCOL</p>
+      <h1>T-FLEX DOCs 15 MCP</h1>
+      <p class="lead">Read-only MCP layer over the normalized T-FLEX DOCs 15 API and help corpus.</p>
+    </header>
+
+    <section class="grid" aria-label="Dataset metrics">
+      <article><span id="pages">—</span><small>pages</small></article>
+      <article><span id="symbols">—</span><small>API symbols</small></article>
+      <article><span id="types">—</span><small>types</small></article>
+      <article><span id="edges">—</span><small>graph edges</small></article>
+    </section>
+
+    <section class="panel">
+      <h2>Runtime probe</h2>
+      <label for="runtime">HTTP runtime base URL</label>
+      <div class="probe-row">
+        <input id="runtime" type="url" placeholder="https://your-runtime.example">
+        <button id="probe" type="button">Check</button>
+      </div>
+      <pre id="status">Enter a deployed runtime URL to query /healthz and /readyz.</pre>
+    </section>
+
+    <section class="panel">
+      <h2>MCP endpoint</h2>
+      <code>https://&lt;runtime-host&gt;/mcp</code>
+      <p>GitHub Pages hosts this dashboard only. The executable service must run through Node.js or Docker.</p>
+    </section>
+
+    <footer>
+      <a href="https://github.com/KrickmanC/T-FLEX-DOCS-15-MCP">MCP repository</a>
+      <a href="https://github.com/KrickmanC/T-FLEX-DOCs-15-API">API dataset</a>
+    </footer>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
